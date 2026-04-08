@@ -29,6 +29,7 @@ class SupportEnv:
         self.system_message = None
         self.customer_reply = None
         self.refund_issued = False
+        self.order_status_db = {"ORD-12345": "Eligible for Refund"}
         
         if self.task == SupportTask.EASY:
             self.ticket_id = "TCK-001"
